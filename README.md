@@ -26,7 +26,7 @@ This is a modern, responsive web application built with React, Vite, and TypeScr
 ### Prerequisites
 
 * [Node.js](https://nodejs.org/en/download) installed
-* *Optional but recommended:* The companion [C# backend repository](https://github.com/robbobthecorncob1/ProfileCore) cloned and running locally.
+* *Optional but recommended:* The companion [C# backend repository](https://github.com/adamhilty/ProfileCore) cloned and running locally.
 
 ## Installation & Setup
 
